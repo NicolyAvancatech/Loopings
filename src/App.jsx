@@ -16,7 +16,7 @@ export default function App(){
         <button onClick={ ()=> setValor(valor + 1)  } > Valor { valor } </button>
 
         <h2>Digite seu Anime Preferido</h2>
-        <input 
+        <input
             type="text" 
             placeholder="Digite um anime"
             value={nomeAnime}
